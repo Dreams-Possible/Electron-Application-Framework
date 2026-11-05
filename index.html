@@ -10,8 +10,8 @@
     <title>Hello World!</title>
   </head>
   <body>
-    <h1>💖 Hello World!</h1>
-    <p>Welcome to your Electron application.</p>
-    <script type="module" src="/src/renderer.ts"></script>
+    <!-- React 通过页面入口把 App 挂载到这个容器。 -->
+    <div id="root"></div>
+    <script type="module" src="/src/app/renderer.tsx"></script>
   </body>
 </html>

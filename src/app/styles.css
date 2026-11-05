@@ -1,0 +1,6 @@
+/* 基础页面样式，不包含自定义标题栏、拖动区域或顶部占位。 */
+body {
+  font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  margin: 0;
+  padding: 2rem;
+}

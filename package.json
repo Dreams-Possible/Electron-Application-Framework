@@ -16,8 +16,8 @@
     "package": "electron-forge package",
     "make": "electron-forge make",
     "release": "electron-forge release",
-    "lint": "oxlint && oxfmt --check",
-    "lint:fix": "oxlint --fix && oxfmt --write",
+    "lint": "oxlint --config configs/oxlint.json && oxfmt --config configs/oxfmt.json --check",
+    "lint:fix": "oxlint --config configs/oxlint.json --fix && oxfmt --config configs/oxfmt.json --write",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
@@ -44,5 +44,8 @@
     "electron-squirrel-startup": "^1.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
+  },
+  "config": {
+    "forge": "./configs/forge.config.mts"
   }
 }
