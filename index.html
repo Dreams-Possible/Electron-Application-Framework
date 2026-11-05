@@ -2,6 +2,11 @@
 <html>
   <head>
     <meta charset="UTF-8" />
+    <!-- 发布时默认只加载本地资源；开发时由 Vite 配置补充热更新所需的许可。 -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'"
+    />
     <title>Hello World!</title>
   </head>
   <body>
